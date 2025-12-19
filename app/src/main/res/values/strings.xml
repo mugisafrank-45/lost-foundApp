@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Lost And Found App</string>
+    <string name="about_title">About Lost &amp; Found</string>
+    <string name="about_body">This app helps you report and find lost or found items within your community. Post an item, browse listings, and connect with others to recover your belongings.</string>
+    <string name="about_developer">Developed by: [Your Name]</string>
+    <string name="about_contact">Contact: [Your Phone]</string>
+    <string name="about_email">Email: [Your Email]</string>
+
+    <string-array name="categories_array">
+        <item>IDs</item>
+        <item>Phones</item>
+        <item>Animals</item>
+        <item>Documents</item>
+        <item>Children</item>
+        <item>Property</item>
+        <item>Others</item>
+    </string-array>
+</resources>
